@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contractor Estimate Template - Asdale Dynamics, LLC</title>
+<style>
+  :root { --ink: #111827; --muted: #4b5563; --line: #9ca3af; --accent: #1f2937; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; color: var(--ink); font-size: 11pt; line-height: 1.4; }
+  body { padding: 18mm 16mm 16mm 16mm; max-width: 210mm; }
+  .page { border: 0.6pt solid var(--line); padding: 14mm 12mm; page-break-after: always; }
+  .page:last-child { page-break-after: auto; border: none; }
+  @media print {
+    body { padding: 0; }
+    .page { border: none; padding: 14mm 16mm 12mm 16mm; }
+    .no-print { display: none !important; }
+    a { color: inherit; text-decoration: none; }
+  }
+  header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8mm; }
+  .brand { font-size: 15pt; font-weight: 800; letter-spacing: 0.5px; }
+  .doc-kind { font-size: 10.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; border: 1pt solid var(--ink); padding: 1mm 4mm; margin-bottom: 2mm; }
+  .small { font-size: 8pt; color: var(--muted); }
+  h1 { font-size: 13pt; margin: 0 0 3mm 0; }
+  h2 { font-size: 10.5pt; margin: 5mm 0 1.5mm 0; text-transform: uppercase; letter-spacing: 0.4px; color: var(--muted); border-bottom: 0.5pt solid var(--line); padding-bottom: 0.5mm; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 6mm; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm 4mm; }
+  fieldset { border: 0.5pt solid var(--line); padding: 2.5mm 3mm; margin: 0; }
+  legend { font-size: 8.5pt; font-weight: 700; color: var(--muted); padding: 0 1.5mm; }
+  label { font-size: 8pt; color: var(--muted); display: block; margin-bottom: 1mm; }
+  input[type="text"], input[type="number"], input[type="date"], select, textarea { width: 100%; border: 0.5pt solid var(--line); border-radius: 2pt; padding: 1.5mm 2mm; font-size: 9.5pt; font-family: inherit; }
+  input[type="text"], input[type="number"], input[type="date"], select { height: 8mm; }
+  input[type="checkbox"] { width: 4mm; height: 4mm; margin-right: 1.5mm; }
+  input:focus { outline: 0.6pt solid var(--accent); border-color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th, td { border: 0.5pt solid var(--line); padding: 2mm 2.5mm; font-size: 9pt; text-align: left; vertical-align: top; }
+  th { background: #f3f4f6; font-weight: 700; color: var(--ink); font-size: 8pt; text-transform: uppercase; letter-spacing: 0.3px; }
+  td.blank { height: 7mm; }
+  td.right, th.right { text-align: right; }
+  td.total-row { font-weight: 700; background: #f9fafb; }
+  .totals { width: 100%; max-width: 95mm; margin-left: auto; }
+  .signature-row { display: flex; gap: 6mm; margin-top: 7mm; }
+  .sig { flex: 1; border-top: 0.8pt solid var(--ink); padding-top: 2mm; font-size: 8pt; color: var(--muted); text-align: center; }
+  .disclaimer { margin-top: 7mm; font-size: 7pt; color: var(--muted); border-top: 0.5pt solid var(--line); padding-top: 2mm; line-height: 1.35; }
+  .buttons { margin-top: 6mm; display: flex; gap: 3mm; }
+  button { border: 1pt solid var(--ink); background: #fff; color: var(--ink); padding: 2mm 5mm; font-size: 9pt; font-weight: 600; cursor: pointer; border-radius: 2pt; }
+  button:hover { background: #f3f4f6; }
+  button.primary { background: var(--ink); color: #fff; }
+  ul.loose { margin: 1mm 0 2mm 5mm; padding: 0; }
+  ul.loose li { margin-bottom: 1mm; font-size: 9pt; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">ASDALE DYNAMICS, LLC</div>
+  <div class="small">Freebies Kit &bull; Education only, not legal advice &bull; No account needed</div>
+</header>
+
+<div class="page">
+  <div class="doc-kind">Contractor Estimate</div>
+  <h1>Estimate</h1>
+
+  <div class="grid">
+    <div>
+      <h2>Contractor</h2>
+      <label>Business name</label>
+      <input type="text" placeholder="Your business name">
+      <label>Contact name</label>
+      <input type="text" placeholder="Your name">
+      <label>Phone</label>
+      <input type="text" placeholder="(555) 000-0000">
+      <label>Email</label>
+      <input type="text" placeholder="you@example.com">
+      <label>Address</label>
+      <input type="text" placeholder="Street, city, state, ZIP">
+    </div>
+    <div>
+      <h2>Customer</h2>
+      <label>Customer name</label>
+      <input type="text" placeholder="Customer name">
+      <label>Phone</label>
+      <input type="text" placeholder="(555) 000-0000">
+      <label>Email</label>
+      <input type="text" placeholder="customer@example.com">
+      <label>Address</label>
+      <input type="text" placeholder="Job site address">
+      <label>Estimate date</label>
+      <input type="date">
+      <label>Estimate valid through</label>
+      <input type="date">
+    </div>
+  </div>
+
+  <h2>Scope of work</h2>
+  <table>
+    <thead>
+      <tr><th style="width:48%">Description</th><th style="width:12%">Qty</th><th style="width:14%">Unit</th><th class="right" style="width:13%">Unit price</th><th class="right" style="width:13%">Line total</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="blank"></td><td class="blank right"></td><td class="blank"></td><td class="blank right"></td><td class="blank right"></td></tr>
+      <tr><td class="blank"></td><td class="blank right"></td><td class="blank"></td><td class="blank right"></td><td class="blank right"></td></tr>
+      <tr><td class="blank"></td><td class="blank right"></td><td class="blank"></td><td class="blank right"></td><td class="blank right"></td></tr>
+      <tr><td class="blank"></td><td class="blank right"></td><td class="blank"></td><td class="blank right"></td><td class="blank right"></td></tr>
+      <tr><td class="blank"></td><td class="blank right"></td><td class="blank"></td><td class="blank right"></td><td class="blank right"></td></tr>
+    </tbody>
+  </table>
+
+  <table class="totals">
+    <tr><td>Subtotal</td><td class="right blank">$0.00</td></tr>
+    <tr><td>Tax</td><td class="right blank">$0.00</td></tr>
+    <tr class="total-row"><td>Estimate total</td><td class="right blank">$0.00</td></tr>
+  </table>
+
+  <h2>Terms</h2>
+  <ul class="loose">
+    <li>This is an estimate, not a final invoice. Actual charges may vary based on time and materials used.</li>
+    <li>Payment is due upon completion unless otherwise agreed in writing.</li>
+    <li>Changes to the scope of work may change the total price.</li>
+  </ul>
+
+  <div class="signature-row">
+    <div class="sig">Contractor signature<br><span style="font-weight:normal">Date</span></div>
+    <div class="sig">Customer signature<br><span style="font-weight:normal">Date</span></div>
+  </div>
+
+  <div class="disclaimer">
+    <strong>Disclaimer:</strong> Provided by Asdale Dynamics, LLC for education only. This is not legal, tax, or accounting advice. Consult a qualified professional before using this document for your business.
+  </div>
+</div>
+
+<div class="no-print buttons">
+  <button class="primary" onclick="window.print()">Print estimate</button>
+  <button onclick="location.reload()">Clear form</button>
+</div>
+
+</body>
+</html>

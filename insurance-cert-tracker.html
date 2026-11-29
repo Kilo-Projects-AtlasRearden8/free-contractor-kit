@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Insurance Certificate Tracker - Asdale Dynamics, LLC</title>
+<style>
+  :root { --ink: #111827; --muted: #4b5563; --line: #9ca3af; --accent: #1f2937; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; color: var(--ink); font-size: 11pt; line-height: 1.4; }
+  body { padding: 18mm 16mm 16mm 16mm; max-width: 210mm; }
+  .page { border: 0.6pt solid var(--line); padding: 14mm 12mm; page-break-after: always; }
+  .page:last-child { page-break-after: auto; border: none; }
+  @media print {
+    body { padding: 0; }
+    .page { border: none; padding: 14mm 16mm 12mm 16mm; }
+    .no-print { display: none !important; }
+    a { color: inherit; text-decoration: none; }
+  }
+  header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8mm; }
+  .brand { font-size: 15pt; font-weight: 800; letter-spacing: 0.5px; }
+  .doc-kind { font-size: 10.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; border: 1pt solid var(--ink); padding: 1mm 4mm; margin-bottom: 2mm; }
+  .small { font-size: 8pt; color: var(--muted); }
+  h1 { font-size: 13pt; margin: 0 0 3mm 0; }
+  h2 { font-size: 10.5pt; margin: 5mm 0 1.5mm 0; text-transform: uppercase; letter-spacing: 0.4px; color: var(--muted); border-bottom: 0.5pt solid var(--line); padding-bottom: 0.5mm; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 6mm; }
+  .meta label { font-size: 8pt; color: var(--muted); display: block; margin-bottom: 1mm; }
+  input[type="text"], input[type="date"], select { width: 100%; border: 0.5pt solid var(--line); border-radius: 2pt; padding: 1.5mm 2mm; font-size: 9.5pt; font-family: inherit; height: 8mm; }
+  input:focus, select:focus { outline: 0.6pt solid var(--accent); border-color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; margin-top: 1mm; }
+  th, td { border: 0.5pt solid var(--line); padding: 2mm 2.5mm; font-size: 9pt; text-align: left; vertical-align: top; }
+  th { background: #f3f4f6; font-weight: 700; color: var(--ink); font-size: 8pt; text-transform: uppercase; letter-spacing: 0.3px; }
+  td.blank { height: 7mm; }
+  .signature-row { display: flex; gap: 6mm; margin-top: 7mm; }
+  .sig { flex: 1; border-top: 0.8pt solid var(--ink); padding-top: 2mm; font-size: 8pt; color: var(--muted); text-align: center; }
+  .disclaimer { margin-top: 7mm; font-size: 7pt; color: var(--muted); border-top: 0.5pt solid var(--line); padding-top: 2mm; line-height: 1.35; }
+  .buttons { margin-top: 6mm; display: flex; gap: 3mm; }
+  button { border: 1pt solid var(--ink); background: #fff; color: var(--ink); padding: 2mm 5mm; font-size: 9pt; font-weight: 600; cursor: pointer; border-radius: 2pt; }
+  button:hover { background: #f3f4f6; }
+  button.primary { background: var(--ink); color: #fff; }
+  ul.loose { margin: 1mm 0 2mm 5mm; padding: 0; }
+  ul.loose li { margin-bottom: 1mm; font-size: 9pt; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">ASDALE DYNAMICS, LLC</div>
+  <div class="small">Freebies Kit &bull; Education only, not legal advice &bull; No account needed</div>
+</header>
+
+<div class="page">
+  <div class="doc-kind">Insurance Certificate Tracker</div>
+  <h1>Insurance Certificate Tracker</h1>
+  <p class="small">Track certificates of insurance (COIs) for your business and for subcontractors you hire. Knowing when policies expire keeps you covered and clients confident.</p>
+
+  <div class="grid">
+    <div>
+      <h2>Your business</h2>
+      <label>Business name</label>
+      <input type="text" placeholder="Your business name">
+      <label>Agent / broker</label>
+      <input type="text" placeholder="Insurance agent name">
+      <label>Agent phone</label>
+      <input type="text" placeholder="(555) 000-0000">
+    </div>
+    <div>
+      <h2>Tracker prepared</h2>
+      <label>Prepared by</label>
+      <input type="text" placeholder="Your name">
+      <label>Date</label>
+      <input type="date">
+    </div>
+  </div>
+
+  <h2>Your policies</h2>
+  <table>
+    <thead>
+      <tr><th style="width:20%">Coverage type</th><th style="width:16%">Carrier</th><th style="width:14%">Policy number</th><th class="right" style="width:12%">Limits</th><th class="right" style="width:13%">Effective</th><th class="right" style="width:13%">Expires</th><th style="width:12%">COI on file</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>General liability</td><td class="blank"></td><td class="blank"></td><td class="blank right"></td><td class="blank right"></td><td class="blank right"></td><td class="blank"></td></tr>
+      <tr><td>Workers' compensation</td><td class="blank"></td><td class="blank"></td><td class="blank right"></td><td class="blank right"></td><td class="blank right"></td><td class="blank"></td></tr>
+      <tr><td>Commercial auto</td><td class="blank"></td><td class="blank"></td><td class="blank right"></td><td class="blank right"></td><td class="blank right"></td><td class="blank"></td></tr>
+      <tr><td>Professional liability</td><td class="blank"></td><td class="blank"></td><td class="blank right"></td><td class="blank right"></td><td class="blank right"></td><td class="blank"></td></tr>
+      <tr><td>Tools / equipment</td><td class="blank"></td><td class="blank"></td><td class="blank right"></td><td class="blank right"></td><td class="blank right"></td><td class="blank"></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Subcontractor certificates</h2>
+  <table>
+    <thead>
+      <tr><th style="width:20%">Subcontractor</th><th style="width:18%">Coverage type</th><th style="width:14%">Policy number</th><th class="right" style="width:13%">Expires</th><th class="right" style="width:12%">COI received</th><th class="right" style="width:12%">COI verified</th><th style="width:11%">Notes</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank right"></td><td class="blank right"></td><td class="blank right"></td><td class="blank"></td></tr>
+      <tr><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank right"></td><td class="blank right"></td><td class="blank right"></td><td class="blank"></td></tr>
+      <tr><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank right"></td><td class="blank right"></td><td class="blank right"></td><td class="blank"></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Renewal reminders</h2>
+  <ul class="loose">
+    <li>Request updated COIs at least 30 days before a policy expires.</li>
+    <li>Verify the subcontractor's coverage is active before they start work.</li>
+    <li>Keep copies of every COI in a folder labeled by year.</li>
+  </ul>
+
+  <div class="signature-row">
+    <div class="sig">Prepared by<br><span style="font-weight:normal">Date</span></div>
+  </div>
+
+  <div class="disclaimer">
+    <strong>Disclaimer:</strong> Provided by Asdale Dynamics, LLC for education only. This is not legal, tax, or insurance advice. Coverage needs vary by state and trade; consult a licensed insurance professional before making decisions about your policies.
+  </div>
+</div>
+
+<div class="no-print buttons">
+  <button class="primary" onclick="window.print()">Print tracker</button>
+  <button onclick="location.reload()">Clear form</button>
+</div>
+
+</body>
+</html>
