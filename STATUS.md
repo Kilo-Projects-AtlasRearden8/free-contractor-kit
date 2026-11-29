@@ -13,7 +13,8 @@ Files:
 - `lien-waiver.html` — lien waiver basics and sample waiver record
 - `README.md` — usage instructions with copy-paste commands; credits Asdale Dynamics, LLC
 - `LICENSE` — MIT License, copyright line exactly `Copyright (c) 2026 Asdale Dynamics, LLC`
-- `test.js` — offline automated tests (Node.js built-in `node:test`)
+- `package.json` — project metadata with `npm test` script (`node --test`)
+- `test.js` — offline automated tests (Node.js built-in `node:test`, no dependencies)
 - `STATUS.md` — this file
 
 Every page brands Asdale Dynamics, LLC, includes an education-only disclaimer (not legal/tax/accounting advice), has print styles (`@media print`) and fillable form fields, and works offline once saved.
@@ -29,9 +30,15 @@ open estimate.html        # macOS
 
 Fill in the fields in the browser, then print (Ctrl+P / Cmd+P) or save as PDF. No installation, no account, no internet needed after saving.
 
+To verify the kit, run:
+
+```bash
+npm test
+```
+
 ## Verification results
 
-Ran `node test` (Node.js v20.19.2, built-in test runner, no dependencies, fully offline):
+Ran `npm test` (Node.js v20.19.2, built-in `node:test` test runner, no dependencies, fully offline):
 
 ```
 # tests 9
@@ -41,7 +48,7 @@ Ran `node test` (Node.js v20.19.2, built-in test runner, no dependencies, fully 
 
 All 9 tests pass: all kit files exist, LICENSE has the exact copyright line, README credits Asdale Dynamics, LLC and has a Usage section with copy-paste commands, every HTML page brands Asdale Dynamics, LLC and has an education-only disclaimer, every page is printable and fillable, no stubs/TODOs/placeholders, and no secrets or personal data patterns in any file.
 
-Git: initialized, committed as `926f468` (root commit on branch `master`) under existing identity `Dylan Asdale <dylanasdale@users.noreply.github.com>`. Not pushed; no remote created.
+Git: initialized, committed on branch `master` under existing identity `Dylan Asdale <dylanasdale@users.noreply.github.com>`. Not pushed; no remote created.
 
 ## Known gaps
 

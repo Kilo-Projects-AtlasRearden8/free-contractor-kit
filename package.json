@@ -1,0 +1,22 @@
+{
+  "name": "free-contractor-kit",
+  "version": "1.0.0",
+  "description": "Fillable, printable paperwork for independent contractors: estimate, invoice, W-9 checklist, insurance-cert tracker, lien-waiver basics. Education only, not legal advice. Credit Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "type": "module",
+  "author": "Asdale Dynamics, LLC",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "contractor",
+    "estimate",
+    "invoice",
+    "w-9",
+    "insurance",
+    "lien waiver",
+    "printable",
+    "fillable",
+    "freebies"
+  ]
+}

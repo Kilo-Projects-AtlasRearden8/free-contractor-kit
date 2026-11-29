@@ -4,6 +4,10 @@ Fillable, printable paperwork for independent contractors &mdash; no account, no
 
 Open any page in your browser, fill in the fields, and print. Works offline once saved to your computer.
 
+## Who this is for
+
+Independent contractors and sole proprietors who do hands-on trade work &mdash; electricians, plumbers, freelancers, and anyone who used to photocopy handwritten invoices and estimates by hand. This kit replaces that hassle with clean, fillable forms you can complete in your browser and print or save as PDF.
+
 ## What's inside
 
 | File | What it is |
@@ -33,10 +37,10 @@ open estimate.html
 # Press Ctrl+P (or Cmd+P) and choose "Save as PDF" if you do not have a printer
 
 # 4. Run the offline tests
-node test
+npm test
 ```
 
-No installation is required. The pages are plain HTML with embedded CSS and work entirely offline.
+No installation is required. The pages are plain HTML with embedded CSS and work entirely offline. Run `npm test` to verify the kit files are complete and well-formed.
 
 ## Credit
 
